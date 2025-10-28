@@ -130,9 +130,9 @@ $RECYCLE.BIN/
 logs
 *.log
 
-# Lock files (keep package-lock.json but ignore others)
+# Lock files (using pnpm, ignore others)
+package-lock.json
 yarn.lock
-pnpm-lock.yaml
 
 # Cache
 .cache/
